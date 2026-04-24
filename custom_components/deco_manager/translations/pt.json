@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TP-Link Deco Manager",
+        "description": "Configure seu roteador TP-Link Deco. Use as credenciais do dono (owner).",
+        "data": {
+          "host": "Host (ex: http://192.168.68.1)",
+          "username": "Usuário",
+          "password": "Senha",
+          "poll_interval": "Intervalo de atualização (segundos)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Não foi possível conectar ao Deco. Verifique o endereço.",
+      "invalid_auth": "Credenciais inválidas. Use a conta owner do TP-Link.",
+      "unknown": "Erro inesperado. Verifique os logs."
+    },
+    "abort": {
+      "already_configured": "Este Deco já está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções do Deco Manager",
+        "data": {
+          "poll_interval": "Intervalo de atualização (segundos)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "deco_manager",
+  "name": "TP-Link Deco Manager",
+  "version": "0.1.0",
+  "documentation": "https://github.com/SEU_USUARIO/ha-deco-manager",
+  "issue_tracker": "https://github.com/SEU_USUARIO/ha-deco-manager/issues",
+  "requirements": ["cryptography>=3.1", "pycryptodome>=3.0"],
+  "dependencies": [],
+  "codeowners": ["@SEU_USUARIO"],
+  "iot_class": "local_polling",
+  "config_flow": true
+}
